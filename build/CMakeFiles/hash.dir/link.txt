@@ -1,0 +1,1 @@
+/usr/bin/g++-14 CMakeFiles/hash.dir/src/main.cpp.o -o hash 
