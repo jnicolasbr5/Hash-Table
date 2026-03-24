@@ -11,6 +11,7 @@ CMakeFiles/hash.dir/src/main.cpp.o: /home/usuario/Ayeda/p4_entregable/practica4/
   /home/usuario/Ayeda/p4_entregable/practica4/include/hash_table.hpp \
   /home/usuario/Ayeda/p4_entregable/practica4/include/modulo.hpp \
   /home/usuario/Ayeda/p4_entregable/practica4/include/nif.hpp \
+  /home/usuario/Ayeda/p4_entregable/practica4/include/persona.hpp \
   /home/usuario/Ayeda/p4_entregable/practica4/include/pseudoaleatoria.hpp \
   /home/usuario/Ayeda/p4_entregable/practica4/include/redispersion.hpp \
   /home/usuario/Ayeda/p4_entregable/practica4/include/sequence.hpp \
@@ -398,21 +399,17 @@ CMakeFiles/hash.dir/src/main.cpp.o: /home/usuario/Ayeda/p4_entregable/practica4/
 
 /home/usuario/Ayeda/p4_entregable/practica4/include/exploracion_lineal.hpp:
 
-/usr/include/c++/14/bits/stl_numeric.h:
-
 /home/usuario/Ayeda/p4_entregable/practica4/include/modulo.hpp:
 
-/home/usuario/Ayeda/p4_entregable/practica4/include/dynamic_sequence.hpp:
+/usr/include/x86_64-linux-gnu/c++/14/bits/ctype_inline.h:
 
-/usr/include/x86_64-linux-gnu/bits/byteswap.h:
+/usr/include/c++/14/clocale:
 
-/usr/include/c++/14/bits/locale_conv.h:
-
-/usr/include/c++/14/iosfwd:
-
-/usr/include/c++/14/bits/memory_resource.h:
+/usr/include/c++/14/bits/nested_exception.h:
 
 /usr/include/c++/14/bits/basic_ios.h:
+
+/usr/include/c++/14/bits/stl_numeric.h:
 
 /usr/include/c++/14/bits/alloc_traits.h:
 
@@ -434,21 +431,15 @@ CMakeFiles/hash.dir/src/main.cpp.o: /home/usuario/Ayeda/p4_entregable/practica4/
 
 /usr/include/c++/14/numeric:
 
-/usr/include/c++/14/bits/stl_vector.h:
-
-/usr/include/c++/14/bits/ranges_util.h:
-
-/usr/include/c++/14/bits/basic_string.tcc:
-
-/usr/include/x86_64-linux-gnu/c++/14/bits/ctype_inline.h:
-
-/usr/include/c++/14/clocale:
-
 /usr/include/alloca.h:
 
 /usr/include/c++/14/type_traits:
 
 /usr/include/x86_64-linux-gnu/bits/waitstatus.h:
+
+/usr/include/x86_64-linux-gnu/c++/14/bits/c++config.h:
+
+/usr/include/c++/14/cerrno:
 
 /home/usuario/Ayeda/p4_entregable/practica4/include/suma.hpp:
 
@@ -469,8 +460,6 @@ CMakeFiles/hash.dir/src/main.cpp.o: /home/usuario/Ayeda/p4_entregable/practica4/
 /home/usuario/Ayeda/p4_entregable/practica4/include/hash_table.hpp:
 
 /usr/include/c++/14/bits/allocator.h:
-
-/usr/include/c++/14/bits/nested_exception.h:
 
 /usr/include/c++/14/bits/streambuf_iterator.h:
 
@@ -496,6 +485,10 @@ CMakeFiles/hash.dir/src/main.cpp.o: /home/usuario/Ayeda/p4_entregable/practica4/
 
 /usr/include/c++/14/bits/char_traits.h:
 
+/home/usuario/Ayeda/p4_entregable/practica4/include/dynamic_sequence.hpp:
+
+/usr/include/x86_64-linux-gnu/bits/byteswap.h:
+
 /usr/include/c++/14/bits/streambuf.tcc:
 
 /usr/include/c++/14/ios:
@@ -507,10 +500,6 @@ CMakeFiles/hash.dir/src/main.cpp.o: /home/usuario/Ayeda/p4_entregable/practica4/
 /usr/include/c++/14/bits/ostream_insert.h:
 
 /usr/include/c++/14/random:
-
-/usr/include/c++/14/cctype:
-
-/usr/include/c++/14/bits/exception.h:
 
 /usr/include/c++/14/cstdio:
 
@@ -532,11 +521,27 @@ CMakeFiles/hash.dir/src/main.cpp.o: /home/usuario/Ayeda/p4_entregable/practica4/
 
 /usr/include/stdlib.h:
 
-/usr/include/c++/14/backward/binders.h:
-
 /usr/include/c++/14/debug/assertions.h:
 
 /home/usuario/Ayeda/p4_entregable/practica4/include/sequence.hpp:
+
+/usr/include/c++/14/backward/binders.h:
+
+/usr/include/c++/14/cctype:
+
+/usr/include/c++/14/bits/exception.h:
+
+/usr/include/c++/14/bits/locale_conv.h:
+
+/usr/include/c++/14/iosfwd:
+
+/usr/include/c++/14/bits/stl_vector.h:
+
+/usr/include/c++/14/bits/basic_string.tcc:
+
+/usr/include/c++/14/bits/ranges_util.h:
+
+/usr/include/c++/14/bits/memory_resource.h:
 
 /usr/include/c++/14/bits/basic_ios.tcc:
 
@@ -710,6 +715,8 @@ CMakeFiles/hash.dir/src/main.cpp.o: /home/usuario/Ayeda/p4_entregable/practica4/
 
 /usr/include/math.h:
 
+/home/usuario/Ayeda/p4_entregable/practica4/include/persona.hpp:
+
 /usr/include/wctype.h:
 
 /usr/include/sched.h:
@@ -744,9 +751,9 @@ CMakeFiles/hash.dir/src/main.cpp.o: /home/usuario/Ayeda/p4_entregable/practica4/
 
 /usr/include/x86_64-linux-gnu/bits/mathcalls.h:
 
-/usr/include/c++/14/initializer_list:
-
 /usr/include/c++/14/bits/postypes.h:
+
+/usr/include/c++/14/initializer_list:
 
 /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h:
 
@@ -829,7 +836,3 @@ CMakeFiles/hash.dir/src/main.cpp.o: /home/usuario/Ayeda/p4_entregable/practica4/
 /usr/include/x86_64-linux-gnu/bits/typesizes.h:
 
 /usr/include/x86_64-linux-gnu/c++/14/bits/atomic_word.h:
-
-/usr/include/c++/14/cerrno:
-
-/usr/include/x86_64-linux-gnu/c++/14/bits/c++config.h:

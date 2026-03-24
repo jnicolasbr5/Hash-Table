@@ -28,6 +28,7 @@ set(SOURCES
     include/sequence.hpp
     include/static_sequence.hpp
     include/suma.hpp
+    include/persona.hpp
 )
 
 # Create executable

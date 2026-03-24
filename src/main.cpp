@@ -20,6 +20,7 @@
 
 #include "hash_table.hpp"
 #include "nif.hpp"
+#include "persona.hpp"
 
 struct Datos {
 	unsigned size;
@@ -55,8 +56,8 @@ Datos LeerComandos(std::vector<std::string> vec) {
 void MostrarOpciones() {
 	std::cout << "\n---OPCIONES---" << std::endl;
 	std::cout << "(0) - Finalizar programa" << std::endl;
-	std::cout << "(1) - Insertar NIF" << std::endl;
-	std::cout << "(2) - Buscar NIF" << std::endl;
+	std::cout << "(1) - Insertar persona" << std::endl;
+	std::cout << "(2) - Buscar persona" << std::endl;
 	return;
 }
 
@@ -68,7 +69,7 @@ int main(int argc, char* argv[]) {
 	std::vector<std::string> v_args(argv, argv + argc);
 	Datos datos = LeerComandos(v_args);
 
-	using Key = nif;
+	using Key = persona;
 
 	// Dispersion
 	DispersionFunction<Key>* df = nullptr;
@@ -101,7 +102,7 @@ int main(int argc, char* argv[]) {
 	}
 
 	unsigned eleccion;
-	nif valor;
+	persona valor;
 	while (true) {
 		MostrarOpciones();
 		std::cout << "Elige operacion: ";
@@ -111,23 +112,23 @@ int main(int argc, char* argv[]) {
 			break;
 		}
 
-		std::cout << "NIF: ";
+		std::cout << "---Insertar las claves de persona---\n";
 		std::cin >> valor;
 
 		switch (eleccion) {
 			case 1:
-				std::cout << "Insertando el NIF...\n";
+				std::cout << "Insertando la persona...\n";
 				if (tabla->insert(valor)) {
-					std::cout << "NIF insertado correctamente.\n";
+					std::cout << "Persona insertada correctamente.\n";
 				}	else {
 					std::cout << "ERROR no se pudo insertar.\n";
 				}
 				break;
 
 			case 2:
-				std::cout << "Buscando el NIF...\n";
+				std::cout << "Buscando la persona...\n";
 				if (tabla->search(valor)) {
-					std::cout << "NIF encontrado.\n";
+					std::cout << "Persona encontrada.\n";
 				}	else {
 					std::cout << "ERROR no se encontró.\n";
 				} 

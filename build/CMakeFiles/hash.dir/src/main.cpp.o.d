@@ -222,4 +222,5 @@ CMakeFiles/hash.dir/src/main.cpp.o: \
  /home/usuario/Ayeda/p4_entregable/practica4/include/static_sequence.hpp \
  /home/usuario/Ayeda/p4_entregable/practica4/include/dynamic_sequence.hpp \
  /home/usuario/Ayeda/p4_entregable/practica4/include/hash_table.hpp \
- /home/usuario/Ayeda/p4_entregable/practica4/include/nif.hpp
+ /home/usuario/Ayeda/p4_entregable/practica4/include/nif.hpp \
+ /home/usuario/Ayeda/p4_entregable/practica4/include/persona.hpp
